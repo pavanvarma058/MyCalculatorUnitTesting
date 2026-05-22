@@ -1,0 +1,14 @@
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/bin/Debug/net10.0/MyCalculatorApp
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/bin/Debug/net10.0/MyCalculatorApp.deps.json
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/bin/Debug/net10.0/MyCalculatorApp.runtimeconfig.json
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/bin/Debug/net10.0/MyCalculatorApp.dll
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/bin/Debug/net10.0/MyCalculatorApp.pdb
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/obj/Debug/net10.0/MyCalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/obj/Debug/net10.0/MyCalculatorApp.AssemblyInfoInputs.cache
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/obj/Debug/net10.0/MyCalculatorApp.AssemblyInfo.cs
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/obj/Debug/net10.0/MyCalculatorApp.csproj.CoreCompileInputs.cache
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/obj/Debug/net10.0/MyCalculatorApp.dll
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/obj/Debug/net10.0/refint/MyCalculatorApp.dll
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/obj/Debug/net10.0/MyCalculatorApp.pdb
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/obj/Debug/net10.0/MyCalculatorApp.genruntimeconfig.cache
+/Users/yeswanth/RiderProjects/MyCalculatorApp/MyCalculatorApp/obj/Debug/net10.0/ref/MyCalculatorApp.dll
